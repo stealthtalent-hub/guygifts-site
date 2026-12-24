@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guygifts.co/sitemap.xml
