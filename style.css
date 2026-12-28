@@ -113,3 +113,15 @@ footer a{color:var(--mut)}
 .feature b{font-family:Anton,Impact,sans-serif;font-size:clamp(2rem,5vw,3.4rem);text-transform:uppercase;line-height:1}
 .feature em{font-style:normal;font-weight:700;text-decoration:underline}
 @media(max-width:700px){.feature{grid-template-columns:1fr}}
+
+/* SEO: internal link blocks */
+.more{margin:48px 0 8px}
+.more h2{margin-bottom:14px}
+.chips{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-block;padding:8px 14px;border:2px solid currentColor;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem}
+.chips a:hover{background:var(--b);color:#0a0a0a;border-color:var(--b)}
+.hub .tiles{margin-top:24px}
+.az{list-style:none;padding:0;columns:2 320px;column-gap:32px}
+.az li{break-inside:avoid;margin:0 0 12px}
+.az a{font-weight:700}
+.az span{display:block;opacity:.75;font-size:.92rem}
