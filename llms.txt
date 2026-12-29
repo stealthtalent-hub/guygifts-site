@@ -89,12 +89,10 @@
 - [Gifts for Music Lovers](https://guygifts.co/gifts-for-music-lovers/): Speakers, records and gear for the man who lives with headphones on.
 - [Gifts for Hikers](https://guygifts.co/gifts-for-hikers/): Trail gear that actually gets packed.
 - [Gifts for Cyclists](https://guygifts.co/gifts-for-cyclists/): Lights, tools and gear for road and mountain riders.
-- [Gifts for Woodworkers](https://guygifts.co/gifts-for-woodworkers/): Tools, clamps and shop upgrades.
 - [Gifts for Photographers](https://guygifts.co/gifts-for-photographers/): Bags, straps, lenses and accessories.
 - [Gifts for Runners](https://guygifts.co/gifts-for-runners/): Gear that makes every run easier.
 - [Gifts for Men Who Love to Read](https://guygifts.co/gifts-for-book-lovers-men/): Lights, stands and gear for the reader.
 - [Gifts for Gamers](https://guygifts.co/gifts-for-gamers/): Headsets, controllers and desk gear.
-- [Gifts for Pilots](https://guygifts.co/gifts-for-pilots/): Flight gear and desk gifts for aviators.
 - [Gifts for Wine Lovers](https://guygifts.co/gifts-for-wine-lovers/): Openers, glasses and gear for the wine guy.
 - [Gifts for Skiers and Snowboarders](https://guygifts.co/gifts-for-skiers/): Gloves, goggles and gear for the slopes.
 - [Gifts for BBQ Pitmasters](https://guygifts.co/gifts-for-smokers-bbq/): Thermometers, rubs and tools for the smoker.
@@ -130,13 +128,15 @@
 - [Gifts for Software Engineers](https://guygifts.co/gifts-for-software-engineers/): Keyboards, desk gear and a few good laughs.
 - [Gifts for Pickleball Players](https://guygifts.co/gifts-for-pickleball-players/): Paddles, balls, bags and court-side comfort.
 - [Gifts for Tabletop RPG Players](https://guygifts.co/gifts-for-tabletop-rpg-players/): Dice, maps, miniatures and a good book.
-- [Gifts for EDC Enthusiasts](https://guygifts.co/gifts-for-edc-enthusiasts/): Pocket knives, flashlights, multitools and carry gear.
-- [Gifts for Home Brewers](https://guygifts.co/gifts-for-home-brewers/): Starter kits, gear and ways to make better beer.
 - [Gifts for RV Owners](https://guygifts.co/gifts-for-rv-owners/): Camp kitchen, hookup gear and road trip comforts.
 - [Gifts for Drone Hobbyists](https://guygifts.co/gifts-for-drone-hobbyists/): Batteries, cases and accessories for flying.
-- [Gifts for Disc Golfers](https://guygifts.co/gifts-for-disc-golfers/): Discs, bags and gear for a round in the woods.
 - [Gifts for Welders](https://guygifts.co/gifts-for-welders/): Specific helmets, gloves, markers and hand tools, with the reason for each.
 - [Gifts for Male Nurses](https://guygifts.co/gifts-for-male-nurses/): Comfortable shoes, good coffee and recovery after a shift.
+- [Gifts for Pilots](https://guygifts.co/gifts-for-pilots/): Specific headsets, flight bags, kneeboards and cockpit gear, with the reason for each.
+- [Gifts for Disc Golfers](https://guygifts.co/gifts-for-disc-golfers/): Specific discs, bags, a cart and a backyard basket, with the reason for each.
+- [Gifts for Woodworkers](https://guygifts.co/gifts-for-woodworkers/): Specific chisels, saws, planes, clamps and shop safety gear, with the reason for each.
+- [Gifts for EDC Enthusiasts](https://guygifts.co/gifts-for-edc-enthusiasts/): Specific pocket knives, a multitool, keychain lights and carry gear, with the reason for each.
+- [Gifts for Home Brewers](https://guygifts.co/gifts-for-home-brewers/): Specific starter kits, books, fermentation gear and a pro brew system, with the reason for each.
 
 ## About
 
