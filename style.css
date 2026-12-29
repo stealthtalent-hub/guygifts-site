@@ -125,3 +125,9 @@ footer a{color:var(--mut)}
 .az li{break-inside:avoid;margin:0 0 12px}
 .az a{font-weight:700}
 .az span{display:block;opacity:.75;font-size:.92rem}
+
+.how{border-left:4px solid var(--a);background:var(--card);padding:12px 16px;margin:0 0 22px;font-size:15px;color:#d6d2c8}
+.how strong{color:var(--a);text-transform:uppercase;letter-spacing:1px;font-family:"Barlow Condensed",sans-serif;font-size:16px}
+.faq h3{font-size:clamp(20px,2.6vw,26px);margin:22px 0 6px}.faq p{color:#d6d2c8;margin:0 0 6px}
+.buy{font-size:15px;color:#d6d2c8;margin:6px 0}.buy b{color:var(--a)}.src{font-size:13px;color:var(--mut);margin:4px 0 10px}.src a{color:var(--mut);text-decoration:underline}
+.how b,.buy b{font:inherit;font-weight:700;letter-spacing:0;text-transform:none}.how b{color:#fff}
