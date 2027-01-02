@@ -72,7 +72,6 @@
 - [Cool Tech Gifts for Men](https://guygifts.co/cool-tech-gifts-for-men/): Drones, handhelds, 3D printers and gadgets other guys will ask about.
 - [Gifts for Outdoorsmen](https://guygifts.co/gifts-for-outdoorsmen/): Camp gear, coolers, knives, tackle and fire-pit upgrades for the guy who'd rather be outside.
 - [Gifts for Golfers](https://guygifts.co/gifts-for-golfers/): Rangefinders, balls, training aids and clubhouse-worthy gear.
-- [Gifts for Fishermen](https://guygifts.co/gifts-for-fishermen/): Tackle, tools and gear for guys who live for the water.
 - [Gifts for Car Guys](https://guygifts.co/gifts-for-car-guys/): Garage upgrades, detailing gear, tools and cool stuff for the car guy.
 - [Whiskey Gifts for Men](https://guygifts.co/whiskey-gifts-for-men/): Glasses, decanters, tasting sets and accessories. Check local alcohol laws.
 - [Gifts for Gym Guys](https://guygifts.co/gifts-for-gym-guys/): Recovery tools, gym bags, tech and gear for the guy who trains.
@@ -115,21 +114,17 @@
 - [Gifts for Bearded Men](https://guygifts.co/gifts-for-bearded-men/): Oil, combs and grooming gear.
 - [Gifts for Coaches](https://guygifts.co/gifts-for-coaches/): Useful gear and heartfelt thanks.
 - [Gifts for Ranchers and Farmers](https://guygifts.co/gifts-for-ranchers-farmers/): Tough gear for the guy who works the land.
-- [Gifts for Mechanics](https://guygifts.co/gifts-for-mechanics/): Tools and shop gear he will use.
 - [Gifts for Movie Buffs](https://guygifts.co/gifts-for-movie-buffs/): Make movie night better.
 - [Gifts for History Buffs](https://guygifts.co/gifts-for-history-buffs/): Books, maps and collectibles.
 - [Gifts for Conservative Men](https://guygifts.co/gifts-for-conservative-men/): Heritage, outdoors, faith and family.
 - [Gifts for Liberal Men](https://guygifts.co/gifts-for-liberal-men/): Books, travel, coffee and good causes.
 - [Gifts for Sci-Fi Fans](https://guygifts.co/gifts-for-sci-fi-fans/): Space, robots and big ideas.
-- [Gifts for Electricians](https://guygifts.co/gifts-for-electricians/): Tools, safety gear and comfort for long days.
 - [Gifts for Truck Drivers](https://guygifts.co/gifts-for-truck-drivers/): Comfort, cooking and entertainment for the road.
 - [Gifts for Work-From-Home Guys](https://guygifts.co/gifts-for-work-from-home-guys/): Desk upgrades, comfort and a reason to get up.
 - [Gifts for Cocktail Lovers](https://guygifts.co/gifts-for-cocktail-lovers/): Shakers, ice, glassware and good ingredients.
 - [Gifts for Software Engineers](https://guygifts.co/gifts-for-software-engineers/): Keyboards, desk gear and a few good laughs.
 - [Gifts for Pickleball Players](https://guygifts.co/gifts-for-pickleball-players/): Paddles, balls, bags and court-side comfort.
-- [Gifts for Tabletop RPG Players](https://guygifts.co/gifts-for-tabletop-rpg-players/): Dice, maps, miniatures and a good book.
 - [Gifts for RV Owners](https://guygifts.co/gifts-for-rv-owners/): Camp kitchen, hookup gear and road trip comforts.
-- [Gifts for Drone Hobbyists](https://guygifts.co/gifts-for-drone-hobbyists/): Batteries, cases and accessories for flying.
 - [Gifts for Welders](https://guygifts.co/gifts-for-welders/): Specific helmets, gloves, markers and hand tools, with the reason for each.
 - [Gifts for Male Nurses](https://guygifts.co/gifts-for-male-nurses/): Comfortable shoes, good coffee and recovery after a shift.
 - [Gifts for Pilots](https://guygifts.co/gifts-for-pilots/): Specific headsets, flight bags, kneeboards and cockpit gear, with the reason for each.
@@ -137,6 +132,11 @@
 - [Gifts for Woodworkers](https://guygifts.co/gifts-for-woodworkers/): Specific chisels, saws, planes, clamps and shop safety gear, with the reason for each.
 - [Gifts for EDC Enthusiasts](https://guygifts.co/gifts-for-edc-enthusiasts/): Specific pocket knives, a multitool, keychain lights and carry gear, with the reason for each.
 - [Gifts for Home Brewers](https://guygifts.co/gifts-for-home-brewers/): Specific starter kits, books, fermentation gear and a pro brew system, with the reason for each.
+- [Gifts for Mechanics](https://guygifts.co/gifts-for-mechanics/): Specific wrenches, a torque wrench, gloves and lights, with the reason for each.
+- [Gifts for Electricians](https://guygifts.co/gifts-for-electricians/): Specific Klein and Fluke tools, a headlamp and a code book, with the reason for each.
+- [Gifts for Drone Hobbyists](https://guygifts.co/gifts-for-drone-hobbyists/): A camera drone, batteries, filters, an FPV radio and a simulator, with the reason for each.
+- [Gifts for Tabletop RPG Players](https://guygifts.co/gifts-for-tabletop-rpg-players/): The current rulebooks, a starter set, dice, a battle mat and miniatures, with the reason for each.
+- [Gifts for Fishermen](https://guygifts.co/gifts-for-fishermen/): Specific pliers, a fillet knife, a reel, a tackle bag and polarized glasses, with the reason for each.
 
 ## About
 
